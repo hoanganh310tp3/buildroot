@@ -1,0 +1,22 @@
+#!/bin/sh
+
+case "$1" in
+    start)
+        echo "Configuring Ethernet eth0..."
+
+        ifconfig eth0 192.168.10.2 netmask 255.255.255.0 up
+        ;;
+    stop)
+        ifconfig eth0 down
+        ;;
+    restart)
+        $0 stop
+        $0 start
+        ;;
+    *)
+        echo "Usage: $0 {start|stop|restart}"
+        exit 1
+        ;;
+esac
+
+exit 0
