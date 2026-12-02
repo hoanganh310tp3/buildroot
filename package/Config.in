@@ -2961,4 +2961,8 @@ menu "Text editors and viewers"
 	source "package/vim/Config.in"
 endmenu
 
+menu "Broadcom dhd"
+	source "package/bcmdhd/Config.in"
+endmenu
+
 endmenu
